@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-03T16:21:01.094781",
+  "timestamp": "2026-12-04T06:34:47.394000",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 7.2,
+    "avg_relevance": 7.0,
     "bullish": 7,
-    "neutral": 11,
-    "bearish": 7,
-    "high_priority": 9,
+    "neutral": 15,
+    "bearish": 3,
+    "high_priority": 8,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,11 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 6,
+    "Reuters": 8,
     "Bloomberg": 2,
-    "MarketWatch": 1,
     "Caixin/S&P Global": 1,
-    "CNBC": 11
+    "CNBC": 8,
+    "MarketWatch": 2
   },
   "top_signals": [
     {
@@ -28,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +58,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +68,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +78,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,18 +98,8 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.reuters.com/markets/rates-bonds/"
-    },
-    {
-      "headline": "Stock Market Today: Dow logs six-session win streak, S&P 500 and Nasdaq end higher as upbeat economic data boosts yields; Jensen Huang faces D.C. grilling",
-      "score": 8,
-      "source": "MarketWatch",
-      "sentiment": "positive",
-      "impact": "Stocks finished higher, continuing their rebound after Nvidia CEO Jensen Huang engaged in a closed-door interview with members of Congress.",
-      "category": "us_equities",
-      "date": "2026-12-01 23:08",
-      "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -118,7 +108,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -128,28 +118,18 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-03 16:21",
+      "date": "2026-12-04 06:34",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+      "headline": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
       "score": 7,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions\u00a0\u00a0Reuters",
-      "category": "fixed_income",
-      "date": "2026-12-02 20:41",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5"
-    },
-    {
-      "headline": "Why the Nasdaq's win streak is at risk \u2014 plus, a nice update from the Modelo brewer",
-      "score": 7,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "category": "us_equities",
-      "date": "2026-12-02 20:18",
-      "link": "https://www.cnbc.com/investingclub/2026/12/02/why-the-nasdaqs-win-streak-is-risk-plus-a-nice-update-from-the-modelo-brewer.html"
+      "impact": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-03 18:07",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5"
     },
     {
       "headline": "Macy's stock drops 15% as guidance underwhelms Wall Street",
@@ -162,16 +142,6 @@
       "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
     },
     {
-      "headline": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-      "score": 7,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
-      "category": "us_equities",
-      "date": "2026-12-02 05:20",
-      "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
-    },
-    {
       "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
       "score": 7,
       "source": "CNBC",
@@ -182,94 +152,124 @@
       "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
     },
     {
-      "headline": "Victoria\u2019s Secret to wind down operations of Adore Me brand",
+      "headline": "Oil extends decline as rising US supply offsets Middle East disruptions - Reuters",
       "score": 6,
-      "source": "CNBC",
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "Oil extends decline as rising US supply offsets Middle East disruptions\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-04 04:43",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
+    },
+    {
+      "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "score": 6,
+      "source": "MarketWatch",
       "sentiment": "neutral",
-      "impact": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "impact": "Anthropic\u2019s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
       "category": "us_equities",
-      "date": "2026-12-03 16:03",
-      "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html"
+      "date": "2026-12-04 02:34",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
     },
     {
-      "headline": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters",
+      "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "category": "global_markets",
+      "date": "2026-12-04 02:13",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "headline": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
+      "score": 6,
+      "source": "MarketWatch",
+      "sentiment": "neutral",
+      "impact": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+      "category": "us_equities",
+      "date": "2026-12-04 00:17",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+    },
+    {
+      "headline": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
       "score": 6,
       "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-03 15:28",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
+      "sentiment": "neutral",
+      "impact": "Clock ticking, US senators see path to deal to avoid government shutdown\u00a0\u00a0Reuters",
+      "category": "us_equities",
+      "date": "2026-12-03 22:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
     },
     {
-      "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "The RAV4 is a crucial product for the Japanese automaker and has been among the best-selling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+      "impact": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
       "category": "global_markets",
-      "date": "2026-12-03 14:33",
-      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+      "date": "2026-12-03 21:37",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
     },
     {
-      "headline": "My favorite end-of-year money move saved me $621\u2014and it only takes 20 minutes",
+      "headline": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
       "score": 6,
       "source": "CNBC",
       "sentiment": "negative",
-      "impact": "Every December, I take a closer look at my subscriptions to see which ones I can live without. There's always something I can cut.",
+      "impact": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
       "category": "global_markets",
-      "date": "2026-12-03 14:30",
-      "link": "https://www.cnbc.com/make-it/2026/12/03/subscription-audit-cut-recurring-costs.html"
+      "date": "2026-12-03 21:22",
+      "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
     },
     {
-      "headline": "Our top 10 things to watch in the stock market Thursday",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
-      "category": "global_markets",
-      "date": "2026-12-03 14:05",
-      "link": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html"
-    },
-    {
-      "headline": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+      "headline": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
       "score": 6,
       "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites\u00a0\u00a0Reuters",
-      "category": "asia_economy",
-      "date": "2026-12-03 13:59",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5"
+      "sentiment": "neutral",
+      "impact": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-03 21:21",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5"
     },
     {
-      "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+      "headline": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
+      "impact": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
       "category": "global_markets",
-      "date": "2026-12-03 13:40",
-      "link": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html"
+      "date": "2026-12-03 21:03",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
     },
     {
-      "headline": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
+      "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+      "impact": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
       "category": "global_markets",
-      "date": "2026-12-03 12:41",
-      "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
+      "date": "2026-12-03 20:22",
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
     },
     {
-      "headline": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "headline": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "impact": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "category": "global_markets",
-      "date": "2026-12-03 12:00",
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+      "date": "2026-12-03 19:44",
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html"
+    },
+    {
+      "headline": "Hormel Foods offers dim view of retail recovery in 2027, shares crater - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "positive",
+      "impact": "Hormel Foods offers dim view of retail recovery in 2027, shares crater\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-03 18:34",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjhBeG4yVGR5NllPUVNsN0d4TUszbkFaX0lsR2JaeDlxekFtZ1BWbDBPNUJSV3R1YlQ0N05xemtRLXhoaGdOMlM3cFZjdG1SUHVkejFHVmMydm5CQVZZTHNRRWtFblUtWmRFV1Y0YTRmQm9LUm9oWFZNT0M1UlJKTmRpcVk5NnhNUGNkNWpxel94V0IxdUJVeXhuYWotMUFXWWYwbjY5ZDlzY01TZy1wbXNuTUdtaFdodFBqQWJEQWw1WnZWVEJYTHFzYm82NHFfZUE?oc=5"
     }
   ]
 }
