@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-05T21:46:50.192269",
+  "timestamp": "2026-12-06T14:53:47.218372",
   "summary": {
     "total_articles": 25,
     "avg_relevance": 7.0,
     "bullish": 8,
-    "neutral": 12,
-    "bearish": 5,
-    "high_priority": 10,
+    "neutral": 16,
+    "bearish": 1,
+    "high_priority": 8,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,11 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 10,
+    "Reuters": 12,
     "Bloomberg": 2,
-    "The Wall Street Journal": 1,
-    "CNBC": 7,
-    "Caixin/S&P Global": 1
+    "Caixin/S&P Global": 1,
+    "MarketWatch": 3,
+    "CNBC": 3
   },
   "top_signals": [
     {
@@ -28,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +58,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +68,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +78,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,28 +98,8 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.reuters.com/markets/rates-bonds/"
-    },
-    {
-      "headline": "Stock Market Today: OpenAI Slowdown Sparks Slide in Nasdaq; Yields Slip After Jobs Report \u2014 Live Updates",
-      "score": 8,
-      "source": "The Wall Street Journal",
-      "sentiment": "neutral",
-      "impact": "Latest market news.",
-      "category": "us_equities",
-      "date": "2026-12-04 19:55",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
-    },
-    {
-      "headline": "S&P 500 falls almost 2%, Nasdaq slides nearly 3% as investors move out of Nvidia and other AI stocks: Live updates",
-      "score": 8,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-      "category": "us_equities",
-      "date": "2026-12-04 19:32",
-      "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -128,7 +108,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -138,78 +118,148 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-05 21:46",
+      "date": "2026-12-06 14:53",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-      "category": "global_markets",
-      "date": "2026-12-05 19:53",
-      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+      "headline": "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+      "score": 7,
+      "source": "MarketWatch",
+      "sentiment": "neutral",
+      "impact": "AI\u2019s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-06 14:00",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
     },
     {
-      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "headline": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "score": 7,
+      "source": "MarketWatch",
       "sentiment": "positive",
-      "impact": "Hezbollah chief vows more protests against Lebanese government\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-05 19:36",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5"
+      "impact": "The dollar is at its highest level since March 2025. Here\u2019s why the rally might not be over yet.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-06 13:00",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
     },
     {
-      "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "score": 6,
-      "source": "CNBC",
+      "headline": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "score": 7,
+      "source": "MarketWatch",
       "sentiment": "positive",
-      "impact": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
-      "category": "global_markets",
-      "date": "2026-12-05 19:16",
-      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
-    },
-    {
-      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-05 18:58",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
-    },
-    {
-      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Saudi-led coalition launches response as Houthis threaten Riyadh sites\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-05 16:15",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
-    },
-    {
-      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US F-16 pilot in good condition after fighter downed near Iran, US military says\u00a0\u00a0Reuters",
+      "impact": "Earnings are due from Adobe and Broadcom this week.",
       "category": "us_equities",
-      "date": "2026-12-05 15:23",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
+      "date": "2026-12-06 12:00",
+      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories"
     },
     {
-      "headline": "I told my cousin he had 'over $250' in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful\u2014what to do instead",
       "score": 6,
       "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+      "sentiment": "neutral",
+      "impact": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
       "category": "global_markets",
-      "date": "2026-12-05 15:00",
-      "link": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
+      "date": "2026-12-06 13:53",
+      "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html"
+    },
+    {
+      "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
+      "category": "global_markets",
+      "date": "2026-12-06 13:50",
+      "link": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html"
+    },
+    {
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "The execution of Nidal Hasan: a Reuters eyewitness account\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 13:36",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5"
+    },
+    {
+      "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore \u2014 and Jane Austen gave her the courage to do it.",
+      "category": "global_markets",
+      "date": "2026-12-06 13:15",
+      "link": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html"
+    },
+    {
+      "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Israel's Eisenkot faces deadline in bid to end Netanyahu era\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 11:38",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5"
+    },
+    {
+      "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 11:14",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5"
+    },
+    {
+      "headline": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Ukrainian drones strike factory in Russia's Tver region\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 10:05",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5"
+    },
+    {
+      "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 09:12",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5"
+    },
+    {
+      "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "North Korea says China summit concludes most significant year in bilateral ties\u00a0\u00a0Reuters",
+      "category": "asia_economy",
+      "date": "2026-12-06 07:37",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5"
+    },
+    {
+      "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "New Zealand acting Prime Minister Luxon to be acting finance minister\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 03:45",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5"
+    },
+    {
+      "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-06 02:08",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5"
     },
     {
       "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
@@ -218,58 +268,8 @@
       "sentiment": "neutral",
       "impact": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-05 14:03",
+      "date": "2026-12-06 01:22",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5"
-    },
-    {
-      "headline": "AI notetakers are spreading at work. The legal risks are growing",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "neutral",
-      "impact": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "category": "global_markets",
-      "date": "2026-12-05 14:00",
-      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
-    },
-    {
-      "headline": "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "neutral",
-      "impact": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-      "category": "global_markets",
-      "date": "2026-12-05 13:06",
-      "link": "https://www.cnbc.com/i-bought-a-house-for-12000-in-rural-japan/"
-    },
-    {
-      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-05 12:26",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5"
-    },
-    {
-      "headline": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-      "category": "global_markets",
-      "date": "2026-12-05 12:00",
-      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-    },
-    {
-      "headline": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet\u00a0\u00a0Reuters",
-      "category": "us_equities",
-      "date": "2026-12-05 09:10",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5"
     }
   ]
 }
