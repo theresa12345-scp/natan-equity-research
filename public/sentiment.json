@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-11T06:59:53.965847",
+  "timestamp": "2026-12-11T22:39:57.811111",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 7.2,
-    "bullish": 7,
-    "neutral": 14,
-    "bearish": 4,
-    "high_priority": 8,
+    "avg_relevance": 7.4,
+    "bullish": 8,
+    "neutral": 12,
+    "bearish": 5,
+    "high_priority": 10,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,14 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 14,
+    "Reuters": 4,
     "Bloomberg": 3,
+    "CNBC": 5,
     "Caixin/S&P Global": 1,
-    "NBC News": 1,
-    "CNBC": 2
+    "MarketWatch": 4,
+    "Fox News": 1,
+    "Fox Business": 1,
+    "The Wall Street Journal": 2
   },
   "top_signals": [
     {
@@ -28,7 +31,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +41,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +51,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +61,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +71,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +81,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +91,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,8 +101,28 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.reuters.com/markets/rates-bonds/"
+    },
+    {
+      "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-11 16:23",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+    },
+    {
+      "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "positive",
+      "impact": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-11 13:47",
+      "link": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -108,7 +131,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -118,68 +141,98 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-11 06:59",
+      "date": "2026-12-11 22:39",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
+      "headline": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
       "score": 7,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Stocks sell off with AI shares, bonds get safe-haven bid\u00a0\u00a0Reuters",
-      "category": "fixed_income",
-      "date": "2026-12-10 23:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
-    },
-    {
-      "headline": "Ukraine's central bank governor tenders resignation - Reuters",
-      "score": 7,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Ukraine's central bank governor tenders resignation\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-10 22:19",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGtLQzZPLU9hZHI5NlhGTFF2QW9CS2pNYjM5d25MVzFrdlFhSURfMUNTUFdfQ3pSYzFJVElyTWRTU2UwQlBCb3RmU2E5WDAzdnVFSndHMWxaUml0cTg2UnAtOVVQaExDbVBKNEp2NU44MURYUTVwaXd6aUh6eG9qSlJNNHBSNm5VUERLbzlHYmtiS3k0TVJF?oc=5"
-    },
-    {
-      "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
-      "score": 7,
-      "source": "Reuters",
+      "source": "MarketWatch",
       "sentiment": "negative",
-      "impact": "US inflation remains high, but lower gasoline prices offer some relief\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-10 20:30",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
+      "impact": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years \u2014 suggesting the rate peaked",
+      "category": "fixed_income",
+      "date": "2026-12-11 21:41",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
     },
     {
-      "headline": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+      "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "score": 7,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "category": "commodities",
+      "date": "2026-12-11 18:52",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+    },
+    {
+      "headline": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
+      "score": 7,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-11 12:14",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG?oc=5"
+    },
+    {
+      "headline": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
+      "score": 7,
+      "source": "Fox News",
+      "sentiment": "negative",
+      "impact": "Federal Reserve Chair Kevin Warsh says bad actors could use artificial intelligence to disrupt the U.S. financial system after AI-driven cyberattacks hit unemployment insurance websites across at least 17 states.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-10 21:47",
+      "link": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10"
+    },
+    {
+      "headline": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+      "score": 7,
+      "source": "Fox Business",
+      "sentiment": "negative",
+      "impact": "Donald Trump criticized Fed Chair Kevin Warsh after the FOMC hiked rates, arguing lower interest rates would bring down inflation and help housing.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-10 20:38",
+      "link": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
+    },
+    {
+      "headline": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
       "score": 7,
       "source": "Bloomberg",
-      "sentiment": "positive",
-      "impact": "Stocks fluctuated as traders debated the implications of the Federal Reserve\u2019s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes would undermine economic growth. Bonds rose.",
+      "sentiment": "neutral",
+      "impact": "Wall Street was rattled by a rout in technology stocks as worries about financing the artificial-intelligence buildout emerged with the Federal Reserve expected to keep boosting borrowing costs.",
       "category": "us_monetary_policy",
-      "date": "2026-12-10 00:34",
+      "date": "2026-12-10 20:00",
       "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
     },
     {
-      "headline": "Trump fumes after failed pressure campaign on Fed interest rates",
+      "headline": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
       "score": 7,
-      "source": "NBC News",
-      "sentiment": "negative",
-      "impact": "The Federal Reserve raised rates Wednesday for the second time this year. The president had publicly lobbied for a \u201cgiant\u201d cut.",
+      "source": "The Wall Street Journal",
+      "sentiment": "neutral",
+      "impact": "The November Consumer Price Index Report showed annual inflation remained high at 3.7%. Follow along for the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
       "category": "us_monetary_policy",
-      "date": "2026-12-10 00:14",
-      "link": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804"
+      "date": "2026-12-10 19:27",
+      "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026"
     },
     {
-      "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "headline": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "score": 7,
+      "source": "The Wall Street Journal",
+      "sentiment": "positive",
+      "impact": "Three Democratic-appointed governors questioned the rule, which will allow U.S. banks to hold billions of dollars less in capital to cushion against economic downturns",
+      "category": "us_monetary_policy",
+      "date": "2026-12-10 17:38",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108"
+    },
+    {
+      "headline": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
       "score": 7,
       "source": "CNBC",
       "sentiment": "negative",
-      "impact": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-      "category": "global_markets",
-      "date": "2026-12-09 21:38",
-      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+      "impact": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+      "category": "us_equities",
+      "date": "2026-12-10 16:46",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
     },
     {
       "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
@@ -188,88 +241,38 @@
       "sentiment": "neutral",
       "impact": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
       "category": "us_monetary_policy",
-      "date": "2026-12-09 19:04",
+      "date": "2026-12-09 20:15",
       "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html"
     },
     {
-      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "headline": "19 stocks that were up at least 5% as the S&P 500 sank this week",
       "score": 6,
-      "source": "Reuters",
+      "source": "MarketWatch",
       "sentiment": "neutral",
-      "impact": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-11 05:47",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
-    },
-    {
-      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Oil falls after US House vote to curb Iran war, Netanyahu ouster\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-11 04:07",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-    },
-    {
-      "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-11 04:05",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5"
-    },
-    {
-      "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks\u00a0\u00a0Reuters",
+      "impact": "Stocks bucking the week\u2019s downward trend included Meta Platforms, Broadcom and Coinbase.",
       "category": "us_equities",
-      "date": "2026-12-11 02:13",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
+      "date": "2026-12-11 22:33",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
     },
     {
-      "headline": "Texas grid operator disqualifies 18 data center projects after review - Reuters",
+      "headline": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Texas grid operator disqualifies 18 data center projects after review\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-11 01:19",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5"
+      "source": "MarketWatch",
+      "sentiment": "negative",
+      "impact": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a \u201cmodest\u201d hit for fiscal year 2028.",
+      "category": "corporate_earnings",
+      "date": "2026-12-11 22:27",
+      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
     },
     {
-      "headline": "US House backs resolution seeking to end Iran war - Reuters",
+      "headline": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "score": 6,
-      "source": "Reuters",
+      "source": "MarketWatch",
       "sentiment": "neutral",
-      "impact": "US House backs resolution seeking to end Iran war\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-10 23:22",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
-    },
-    {
-      "headline": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-10 22:57",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5"
-    },
-    {
-      "headline": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-10 22:49",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmxPd1VHc3lCUFdZQUlJdEIzdUp3Y0luc3ZoNGN6TGY1bnlVSTVic2c4NkNuNEJCWElKSDhjMG5hZU1rZkdkYlFqT3pTVDVtODJIZVhyYVY1WGxmSktfSmFYR1VTd0hVckRzbENMaE52NXhjYnlHWmQxM0JEOHdySElNdTVLa0JLRF90VTAza3FWb25XN0tzT1JEQjlpWVQ4VV9VMEl4aXJMdw?oc=5"
+      "impact": "While some S&P 500 stocks saw increased volumes during the new \u2018overnight\u2019 session, most of the investors who traded were based in Asia.",
+      "category": "us_equities",
+      "date": "2026-12-11 22:08",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
     }
   ]
 }
