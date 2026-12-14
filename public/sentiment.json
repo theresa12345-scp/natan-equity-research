@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-14T04:52:25.499147",
+  "timestamp": "2026-12-14T23:55:11.316403",
   "summary": {
     "total_articles": 25,
     "avg_relevance": 7.1,
-    "bullish": 7,
-    "neutral": 15,
+    "bullish": 8,
+    "neutral": 14,
     "bearish": 3,
-    "high_priority": 8,
+    "high_priority": 9,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,11 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 15,
+    "Reuters": 10,
     "Bloomberg": 2,
+    "CNBC": 7,
     "Caixin/S&P Global": 1,
-    "CNBC": 1,
-    "MarketWatch": 2
+    "MarketWatch": 1
   },
   "top_signals": [
     {
@@ -28,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +58,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +68,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +78,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,8 +98,18 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.reuters.com/markets/rates-bonds/"
+    },
+    {
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-14 14:00",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -108,7 +118,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -118,158 +128,148 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-14 04:52",
+      "date": "2026-12-14 23:55",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Gold holds steady with inflation data in focus - Reuters",
+      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
       "score": 7,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Gold holds steady with inflation data in focus\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-14 01:39",
+      "impact": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets\u00a0\u00a0Reuters",
+      "category": "us_monetary_policy",
+      "date": "2026-12-14 19:19",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
     },
     {
-      "headline": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
-      "score": 7,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Asia stocks bounce, eyes on central banks and Nvidia\u00a0\u00a0Reuters",
-      "category": "asia_economy",
-      "date": "2026-12-14 00:53",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
-    },
-    {
-      "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "headline": "We're selling more shares of a big 2026 winner to protect profits",
       "score": 7,
       "source": "CNBC",
-      "sentiment": "neutral",
-      "impact": "There may be pain ahead, but there are too many reasons to stay the course.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-13 17:35",
-      "link": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html"
+      "sentiment": "positive",
+      "impact": "We don't want to let our big gains slip away.",
+      "category": "corporate_earnings",
+      "date": "2026-12-14 13:41",
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html"
     },
     {
-      "headline": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
+      "headline": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
       "score": 7,
-      "source": "MarketWatch",
+      "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-13 15:56",
-      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+      "impact": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-14 13:19",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2pyWG40WFlSODFkX01kM1J5VFFoUlA1SFozMjhoTXQxMVpuMGpaUUdFVjZ6WXVtOTYtYW1iZ09VZXNkeGhwejNHSUk4M2xFQzhfSTFhZEJqQ2x1aV9sRnVNczdCNlNkTUxpQU50V1M5aktXalc2dlpUY1dDYTl1ZUJoR3RrY2g0dEtFS0NrS2ZOZE5JeVNHZ1BOMWJCdzVjWFhZYlZSdDhYMEVtZmZmdHFLZ0YxZ05YVUZBSXF5aEhzcVRWWXpxU2FKdkI?oc=5"
     },
     {
-      "headline": "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week.",
-      "score": 7,
+      "headline": "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Morocco names first ambassador to Israel, Eisenkot hails move\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-14 21:33",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5"
+    },
+    {
+      "headline": "Oracle\u2019s shares jump after earnings beat and new cloud deals",
+      "score": 6,
       "source": "MarketWatch",
       "sentiment": "positive",
-      "impact": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-      "category": "us_equities",
-      "date": "2026-12-13 15:00",
-      "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+      "impact": "New cloud contracts with Google and Meta are giving investors confidence in Oracle\u2019s AI push",
+      "category": "corporate_earnings",
+      "date": "2026-12-14 21:30",
+      "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
     },
     {
-      "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters",
+      "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Australian prime minister urges human control of AI amid wave of cyberattacks\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-14 03:41",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5"
-    },
-    {
-      "headline": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "source": "CNBC",
       "sentiment": "negative",
-      "impact": "China's Xi says EU's trade diversification push should not mean excluding China\u00a0\u00a0Reuters",
-      "category": "asia_economy",
-      "date": "2026-12-14 03:27",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5"
+      "impact": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+      "category": "global_markets",
+      "date": "2026-12-14 21:18",
+      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
     },
     {
-      "headline": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
+      "headline": "Should you skip your employer's 401(k)? Here's what financial planners say",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
+      "category": "global_markets",
+      "date": "2026-12-14 21:13",
+      "link": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html"
+    },
+    {
+      "headline": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say\u00a0\u00a0Reuters",
+      "impact": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-14 03:26",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5"
+      "date": "2026-12-14 20:37",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3F6Ymc3MC1UOUNkY0RqZkhxZ2VCcGRBbU1fQVhBRGUxcVY1dmFIblp3NjBiX0RwNmRCZ3ljVFptMko5OXNOWkw0VGJZRmlWeWlKRnFmVXlNUWZmNF9XeWM5dzVOZVl6Y1NXX2pXOHVtYjQxN1VobEt0RnRJSXVPRDZlWV80dTVfSU9tNGt1OW5EOE03clY0LWZTREFqdHlVSWtHMXhBZ01lTFV3ckR4ZDFyUkdRTk0w?oc=5"
     },
     {
-      "headline": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting - Reuters",
+      "headline": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-14 02:19",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2ZRWWtwVC0zTEFnWWtOTWJndXpPTjBQU3ppLUpYV24xc1Vja0V1RnBJYUJOd0tnN1NsQ0pjZzk4dWloblM2bnZub3k0RlJfVW0xRWhYejBCczM3bXFNRV9TMUVTenNQbUlPeEthdTZseWJiUTVMT00tTE9wamNNemozZWZTSlBNYXdqWFJlaDZXTEFVOUY5dUZNWXlhOGNmSk5kZFhoN0VBZGdDYnJMeWxKaEl2T1ZILXNv?oc=5"
-    },
-    {
-      "headline": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Trump says he may veto defense spending bill if it restricts military action in Iran\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-14 02:16",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5"
-    },
-    {
-      "headline": "India's IndiGo says systems back up after Microsoft outage disrupts flights - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "India's IndiGo says systems back up after Microsoft outage disrupts flights\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-14 02:04",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5"
-    },
-    {
-      "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Oil rebounds from four-month lows on fear of more Houthi attacks\u00a0\u00a0Reuters",
+      "impact": "Oil steady, near 4-month lows on forecasts of oil surplus\u00a0\u00a0Reuters",
       "category": "commodities",
-      "date": "2026-12-14 01:56",
+      "date": "2026-12-14 20:29",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5"
     },
     {
-      "headline": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
+      "headline": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
       "score": 6,
       "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Iran issues orders aimed at breaking the US naval blockade, top security official says\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-14 20:17",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5"
+    },
+    {
+      "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "score": 6,
+      "source": "CNBC",
       "sentiment": "negative",
-      "impact": "Weakened Trump goes to G20 in Florida in search of win\u00a0\u00a0Reuters",
+      "impact": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "category": "global_markets",
-      "date": "2026-12-14 01:55",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5"
+      "date": "2026-12-14 20:12",
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html"
     },
     {
-      "headline": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
+      "headline": "Trump says US working on deal to send oil to China - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-14 01:32",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5"
+      "impact": "Trump says US working on deal to send oil to China\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-14 19:33",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
     },
     {
-      "headline": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
+      "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
       "score": 6,
-      "source": "Reuters",
+      "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'\u00a0\u00a0Reuters",
+      "impact": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
       "category": "global_markets",
-      "date": "2026-12-14 01:31",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5"
+      "date": "2026-12-14 19:32",
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html"
+    },
+    {
+      "headline": "Boeing to cut more than 800 workers in Washington state",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "category": "global_markets",
+      "date": "2026-12-14 18:56",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
     }
   ]
 }
