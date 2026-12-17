@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T12:05:10.934647",
+  "timestamp": "2026-12-17T18:52:02.319142",
   "summary": {
     "total_articles": 25,
     "avg_relevance": 7.1,
-    "bullish": 10,
-    "neutral": 13,
-    "bearish": 2,
-    "high_priority": 9,
+    "bullish": 7,
+    "neutral": 14,
+    "bearish": 4,
+    "high_priority": 10,
     "material_events": 4
   },
   "sources": {
@@ -14,12 +14,12 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 11,
-    "Bloomberg": 2,
-    "CNBC": 5,
-    "Caixin/S&P Global": 1,
+    "Reuters": 8,
+    "Bloomberg": 3,
     "The Wall Street Journal": 1,
-    "MarketWatch": 1
+    "Caixin/S&P Global": 1,
+    "CNBC": 7,
+    "Yahoo Entertainment": 1
   },
   "top_signals": [
     {
@@ -29,7 +29,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -39,7 +39,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -49,7 +49,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -59,7 +59,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -69,7 +69,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -79,7 +79,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -89,7 +89,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -99,18 +99,28 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.reuters.com/markets/rates-bonds/"
     },
     {
-      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Point Up \u2014 Live Updates",
       "score": 8,
-      "source": "CNBC",
+      "source": "The Wall Street Journal",
+      "sentiment": "neutral",
+      "impact": "Latest market news.",
+      "category": "us_equities",
+      "date": "2026-12-16 13:29",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026"
+    },
+    {
+      "headline": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
+      "score": 8,
+      "source": "Bloomberg",
       "sentiment": "negative",
-      "impact": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-16 21:29",
-      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      "impact": "Money managers across Wall Street are wagering that a brutal run for US bonds may finally be inching toward an end.",
+      "category": "us_equities",
+      "date": "2026-12-16 12:00",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -119,7 +129,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -129,78 +139,48 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-17 12:05",
+      "date": "2026-12-17 18:52",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
-      "score": 7,
-      "source": "Reuters",
-      "sentiment": "positive",
-      "impact": "Indian shares end flat as higher crude, Fed rate hike worries weigh\u00a0\u00a0Reuters",
-      "category": "us_monetary_policy",
-      "date": "2026-12-17 10:22",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5"
-    },
-    {
-      "headline": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
-      "score": 7,
-      "source": "The Wall Street Journal",
-      "sentiment": "neutral",
-      "impact": "Three insurers and Guggenheim Partners are no longer subjects or targets in the investigation, which authorities told the firms is ongoing",
-      "category": "us_monetary_policy",
-      "date": "2026-12-16 11:46",
-      "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2"
-    },
-    {
-      "headline": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
       "score": 7,
       "source": "CNBC",
-      "sentiment": "positive",
-      "impact": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "category": "us_equities",
-      "date": "2026-12-16 10:12",
-      "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
-    },
-    {
-      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "neutral",
-      "impact": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-      "category": "global_markets",
-      "date": "2026-12-17 12:00",
-      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
-    },
-    {
-      "headline": "Bond investors aren\u2019t getting paid enough for deficit risks and the AI debt market is \u2018shaky,\u2019 warns the founder of a $21 billion hedge fund",
-      "score": 6,
-      "source": "MarketWatch",
       "sentiment": "negative",
-      "impact": "Investors in bonds are getting far too little compensation for the risks they\u2019re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
-      "category": "fixed_income",
-      "date": "2026-12-17 11:26",
-      "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories"
+      "impact": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "category": "us_monetary_policy",
+      "date": "2026-12-17 12:00",
+      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
     },
     {
-      "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "headline": "Stock market today: Dow sinks, S&P 500 and Nasdaq drift higher as Nvidia stock rebounds",
+      "score": 7,
+      "source": "Yahoo Entertainment",
       "sentiment": "neutral",
-      "impact": "Oil prices extend gains as Middle East tanker attacks fan supply concerns\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-17 11:18",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+      "impact": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
+      "category": "us_equities",
+      "date": "2026-12-16 14:41",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
     },
     {
-      "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+      "headline": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "impact": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
       "category": "global_markets",
-      "date": "2026-12-17 11:00",
-      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+      "date": "2026-12-17 18:10",
+      "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+    },
+    {
+      "headline": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-17 17:39",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5"
     },
     {
       "headline": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
@@ -209,68 +189,88 @@
       "sentiment": "neutral",
       "impact": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-17 10:36",
+      "date": "2026-12-17 17:25",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
     },
     {
-      "headline": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "headline": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-17 17:17",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+    },
+    {
+      "headline": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "impact": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
       "category": "global_markets",
-      "date": "2026-12-17 10:30",
-      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html"
+      "date": "2026-12-17 17:08",
+      "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
     },
     {
-      "headline": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters",
+      "headline": "Reuters | Breaking International News & Views - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv\u00a0\u00a0Reuters",
+      "impact": "Reuters | Breaking International News & Views\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-17 10:09",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5"
+      "date": "2026-12-17 16:16",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5"
     },
     {
-      "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
       "score": 6,
-      "source": "Reuters",
+      "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria\u00a0\u00a0Reuters",
+      "impact": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
       "category": "global_markets",
-      "date": "2026-12-17 08:36",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
+      "date": "2026-12-17 16:08",
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
     },
     {
-      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain\u00a0\u00a0Reuters",
-      "category": "asia_economy",
-      "date": "2026-12-17 07:23",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5"
-    },
-    {
-      "headline": "South Africa's MTN finds Iranian associate got unauthorised US tech - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "source": "CNBC",
       "sentiment": "positive",
-      "impact": "South Africa's MTN finds Iranian associate got unauthorised US tech\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-17 06:33",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHVWaGdRZnlPdUZYMXR4R3N1YzJTRG02bnhlWnNIUTVOUXhLbE9mVGY0TFMwdHdwTFg0MHhLRVJ4SE9WcEVyeVJ6YmJ4Y3FqRHI2ZTVwTTJJMFlkUlJxZXF5ZzFYTjlDbUNPZVptX0JMY2pQUGE0cV9id0RFMTIwRVpUaUZRRUhjS19ndTU0VGNRQ2xsLXJVckxhTEYyb254Zjl3azlXVlFlOS1JUGpleGViR3FZVDJNZTVOMw?oc=5"
+      "impact": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "category": "commodities",
+      "date": "2026-12-17 16:04",
+      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
     },
     {
-      "headline": "Australia warns against panic buying as Woolworths hack leaves some shelves bare - Reuters",
+      "headline": "We're adding to our position in a consumer stock that's out of favor",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "The purchase will help us lower our cost basis in one of our newer stocks.",
+      "category": "global_markets",
+      "date": "2026-12-17 16:04",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html"
+    },
+    {
+      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "category": "global_markets",
+      "date": "2026-12-17 15:40",
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+    },
+    {
+      "headline": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
       "score": 6,
       "source": "Reuters",
-      "sentiment": "positive",
-      "impact": "Australia warns against panic buying as Woolworths hack leaves some shelves bare\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-17 05:38",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcm45bmZLVFJQQ19IS3dPRVJrSGV4MEpVYkN0Q1cwbnp4SVh3UjVhdXVpNmVCS2dYR2pUZ21UWE83bUJkUU0xQmoxejlQRTNTa1EwNWF3WnQ4ZEJ6Y25ndTNkVTJCdEVYYm1zWHJjQV9BQVd1ZE15TlVNaXI0QVYyaVFqVlR1ZGVtQlVfOGhlTE03UUlXQVVtemVJQkpmQ1dRZVloZnpiMDZSR0V6MnhtY0lKY3FSV2NfTTFfT3pRUGdaZi1odXlZ?oc=5"
+      "sentiment": "neutral",
+      "impact": "Iran hits at least eight oil tankers in a day, sources say\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-17 15:05",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5"
     }
   ]
 }
