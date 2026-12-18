@@ -1,25 +1,24 @@
 {
-  "timestamp": "2026-12-18T11:46:20.849084",
+  "timestamp": "2026-12-18T18:40:56.677839",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 7.1,
-    "bullish": 11,
-    "neutral": 13,
-    "bearish": 1,
-    "high_priority": 11,
-    "material_events": 4
+    "avg_relevance": 7.4,
+    "bullish": 13,
+    "neutral": 9,
+    "bearish": 3,
+    "high_priority": 13,
+    "material_events": 5
   },
   "sources": {
     "Bank Indonesia": 1,
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 11,
+    "CNBC": 11,
+    "Reuters": 6,
     "Bloomberg": 2,
-    "CNBC": 2,
-    "Yahoo Entertainment": 1,
     "Caixin/S&P Global": 1,
-    "MarketWatch": 4
+    "The Wall Street Journal": 1
   },
   "top_signals": [
     {
@@ -29,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -39,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -49,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -59,8 +58,18 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
+    },
+    {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "score": 9,
+      "source": "CNBC",
+      "sentiment": "positive",
+      "impact": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-18 14:32",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
     },
     {
       "headline": "Indonesian Rupiah Stabilizes at 15,850/USD on Trade Surplus",
@@ -69,7 +78,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -79,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -89,7 +98,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -99,28 +108,38 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.reuters.com/markets/rates-bonds/"
     },
     {
-      "headline": "Micron beats on earnings as revenue more than quadruples",
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-18 15:02",
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+    },
+    {
+      "headline": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "category": "corporate_earnings",
+      "date": "2026-12-17 22:15",
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+    },
+    {
+      "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
       "score": 8,
       "source": "CNBC",
       "sentiment": "positive",
-      "impact": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "category": "corporate_earnings",
-      "date": "2026-12-17 21:12",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-    },
-    {
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-      "score": 8,
-      "source": "Yahoo Entertainment",
-      "sentiment": "positive",
-      "impact": "Tech stocks continued to attempt a comeback as the Dow remained slightly in the red for the year.",
-      "category": "us_equities",
-      "date": "2026-12-17 10:00",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      "impact": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+      "category": "fixed_income",
+      "date": "2026-12-17 09:59",
+      "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
     },
     {
       "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
@@ -139,7 +158,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -149,128 +168,108 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-18 11:46",
+      "date": "2026-12-18 18:40",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "AI profits are \u2018on steroids\u2019 and it\u2019s going to be bad news if there\u2019s a decline in spending, says famed short seller",
-      "score": 6,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
-      "category": "corporate_earnings",
-      "date": "2026-12-18 11:40",
-      "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories"
-    },
-    {
-      "headline": "The \u2018leading indicator of leading indicators\u2019 is flashing warning signs for profit growth next year",
-      "score": 6,
-      "source": "MarketWatch",
+      "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "score": 7,
+      "source": "CNBC",
       "sentiment": "positive",
-      "impact": "The \u201cleading indicator of leading indicators\u201d is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
+      "impact": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
       "category": "corporate_earnings",
-      "date": "2026-12-18 10:16",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories"
+      "date": "2026-12-18 12:00",
+      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
     },
     {
-      "headline": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "headline": "Why Europe\u2019s Central Banks Are Cooling on Rate Hikes",
+      "score": 7,
+      "source": "The Wall Street Journal",
       "sentiment": "positive",
-      "impact": "Oil prices pull back after gains on Middle East tanker attacks\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-18 10:10",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
-    },
-    {
-      "headline": "Iran's economy is under siege, but resisting collapse - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Iran's economy is under siege, but resisting collapse\u00a0\u00a0Reuters",
+      "impact": "Bank of England holds rates steady, while ECB delivers what many expected to be last rate rise of its cycle",
       "category": "global_markets",
-      "date": "2026-12-18 09:40",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
+      "date": "2026-12-17 15:00",
+      "link": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c"
     },
     {
-      "headline": "Why Micron\u2019s stock is dropping after earnings \u2014\u00a0and weighing down the broader AI trade",
+      "headline": "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
       "score": 6,
-      "source": "MarketWatch",
+      "source": "CNBC",
+      "sentiment": "positive",
+      "impact": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "category": "global_markets",
+      "date": "2026-12-18 17:50",
+      "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+    },
+    {
+      "headline": "\u2018Avengers: Doomsday\u2019 is getting rough reviews. Here\u2019s why it's not hurting opening weekend",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "positive",
+      "impact": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "category": "global_markets",
+      "date": "2026-12-18 17:34",
+      "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+    },
+    {
+      "headline": "Notable deaths of 2026 - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Notable deaths of 2026\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-18 17:15",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5"
+    },
+    {
+      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "score": 6,
+      "source": "CNBC",
       "sentiment": "negative",
-      "impact": "Micron\u2019s earnings report failed to quell Wall Street\u2019s fears that the memory boom is peaking.",
-      "category": "us_equities",
-      "date": "2026-12-18 09:07",
-      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories"
-    },
-    {
-      "headline": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-18 08:08",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5"
-    },
-    {
-      "headline": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm\u00a0\u00a0Reuters",
+      "impact": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "category": "global_markets",
-      "date": "2026-12-18 07:51",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
+      "date": "2026-12-18 17:09",
+      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
     {
-      "headline": "US military says strike killed three in Caribbean - Reuters",
+      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US military says strike killed three in Caribbean\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-18 03:26",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5"
-    },
-    {
-      "headline": "China, Sri Lanka agree to strengthen maritime ties - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "China, Sri Lanka agree to strengthen maritime ties\u00a0\u00a0Reuters",
-      "category": "asia_economy",
-      "date": "2026-12-18 02:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5"
-    },
-    {
-      "headline": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "score": 6,
-      "source": "MarketWatch",
+      "source": "CNBC",
       "sentiment": "positive",
-      "impact": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "category": "corporate_earnings",
-      "date": "2026-12-18 01:07",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+      "impact": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "category": "global_markets",
+      "date": "2026-12-18 16:59",
+      "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html"
     },
     {
-      "headline": "Britain's Miliband to visit Berlin for Iran talks - Reuters",
+      "headline": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Britain's Miliband to visit Berlin for Iran talks\u00a0\u00a0Reuters",
+      "impact": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-18 01:06",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
+      "date": "2026-12-18 16:36",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5"
     },
     {
-      "headline": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
+      "headline": "Mauritius PM says roadmap agreed for Chagos solution within two months - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say\u00a0\u00a0Reuters",
+      "impact": "Mauritius PM says roadmap agreed for Chagos solution within two months\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-17 22:09",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5"
+      "date": "2026-12-18 16:08",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0FCRlE0WHJIU25JREl0Ny1PazBiRkRURG9oTl9XbXhFbVB2c3ktYkx0QTFFbTQ1eWlqd2NSdGdMRzhPRXdMMWRpT2pfLWI3aEFXVUlGYlpfRkR6R0dLZ21Fa19sQTBoYy1EM1JRMlk1c3pZUWQxQWVGN2lXallRdUZScnJzTndMZTluYTFUVnI2RWZLbHR6YUtqU2twQzU1MVJLSXV3Y3JWNVRhbHFpcg?oc=5"
+    },
+    {
+      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "category": "global_markets",
+      "date": "2026-12-18 16:02",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
     }
   ]
 }
