@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-27T18:44:23.010388",
+  "timestamp": "2026-12-28T15:07:50.258644",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 7.0,
-    "bullish": 8,
-    "neutral": 14,
-    "bearish": 3,
-    "high_priority": 9,
+    "avg_relevance": 6.9,
+    "bullish": 9,
+    "neutral": 16,
+    "bearish": 0,
+    "high_priority": 8,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,12 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 14,
+    "Reuters": 12,
     "Bloomberg": 2,
-    "Associated Press": 1,
     "Caixin/S&P Global": 1,
-    "CNBC": 3
+    "The Wall Street Journal": 1,
+    "MarketWatch": 1,
+    "CNBC": 4
   },
   "top_signals": [
     {
@@ -28,7 +29,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +39,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +49,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +59,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +69,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +79,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +89,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,18 +99,8 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.reuters.com/markets/rates-bonds/"
-    },
-    {
-      "headline": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "score": 8,
-      "source": "Associated Press",
-      "sentiment": "neutral",
-      "impact": "The final week of the year will be light on economic updates and will also be a holiday-shortened week for the stock market. The minutes from the latest Federal Reserve meeting and the weekly report on unemployment claims cap off a year of updates that showed\u2026",
-      "category": "us_monetary_policy",
-      "date": "2026-12-26 09:00",
-      "link": "https://apnews.com/article/federal-reserve-inflation-interest-rates-jobs-7e08ac5fc9aae1319b448aaea741e803"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -118,7 +109,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -128,148 +119,158 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-27 18:44",
+      "date": "2026-12-28 15:07",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
+      "headline": "China Industrial Profit Growth Slows in November",
       "score": 7,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Israel's central bank governor to step down early in March after eight years\u00a0\u00a0Reuters",
-      "category": "us_equities",
-      "date": "2026-12-27 16:45",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
-    },
-    {
-      "headline": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-      "score": 7,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-      "category": "global_markets",
-      "date": "2026-12-26 06:00",
-      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
-    },
-    {
-      "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Indian state promises security for Sheikh Hasina's planned Bangladesh return\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 17:17",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
-    },
-    {
-      "headline": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 16:33",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5"
-    },
-    {
-      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 16:27",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
-    },
-    {
-      "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 15:41",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5"
-    },
-    {
-      "headline": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 15:35",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5"
-    },
-    {
-      "headline": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "neutral",
-      "impact": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-      "category": "global_markets",
-      "date": "2026-12-27 14:15",
-      "link": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
-    },
-    {
-      "headline": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
-      "score": 6,
-      "source": "Reuters",
+      "source": "The Wall Street Journal",
       "sentiment": "positive",
-      "impact": "Iran says it will continue nuclear activities 'stronger than before'\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 14:09",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
-    },
-    {
-      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "positive",
-      "impact": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-      "category": "global_markets",
-      "date": "2026-12-27 13:42",
-      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
-    },
-    {
-      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "China completes US trade barrier probes, holds back findings\u00a0\u00a0Reuters",
+      "impact": "Latest market news.",
       "category": "asia_economy",
-      "date": "2026-12-27 13:33",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5"
+      "date": "2026-12-27 01:53",
+      "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c"
     },
     {
-      "headline": "Four killed in Nepal helicopter crash - Reuters",
+      "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Four killed in Nepal helicopter crash\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-27 13:12",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5"
+      "source": "MarketWatch",
+      "sentiment": "neutral",
+      "impact": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
+      "category": "us_monetary_policy",
+      "date": "2026-12-28 15:01",
+      "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
     },
     {
-      "headline": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "headline": "FAA bars U.S. commercial flights from Cuba airspace after attack",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh\u00a0\u00a0Reuters",
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "category": "global_markets",
-      "date": "2026-12-27 13:11",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
+      "date": "2026-12-28 14:49",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
     },
     {
-      "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+      "headline": "Our top 10 things to watch in the stock market Monday",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Stock futures are pointing to a lower open after the U.S. launched an airstrike against Cuba.",
+      "category": "global_markets",
+      "date": "2026-12-28 14:33",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html"
+    },
+    {
+      "headline": "Russia denounces US strike on Cuba as 'act of unprovoked aggression' - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander\u00a0\u00a0Reuters",
+      "impact": "Russia denounces US strike on Cuba as 'act of unprovoked aggression'\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-27 12:59",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+      "date": "2026-12-28 13:47",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5"
+    },
+    {
+      "headline": "US launches long-threatened attack on Cuban military targets - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "US launches long-threatened attack on Cuban military targets\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 13:46",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+    },
+    {
+      "headline": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "positive",
+      "impact": "Stocks dip on chip worries; US attack on Cuba boosts dollar\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 13:06",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+    },
+    {
+      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "category": "global_markets",
+      "date": "2026-12-28 13:00",
+      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
+    {
+      "headline": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 13:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5"
+    },
+    {
+      "headline": "World reacts to US military strikes on Cuba - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "World reacts to US military strikes on Cuba\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 12:26",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5"
+    },
+    {
+      "headline": "U.S. closes Cuba airspace to commercial flights after attack",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "category": "global_markets",
+      "date": "2026-12-28 12:25",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+      "headline": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "positive",
+      "impact": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations\u00a0\u00a0Reuters",
+      "category": "asia_economy",
+      "date": "2026-12-28 11:46",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5"
+    },
+    {
+      "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Iran says no talks with US unless sanctions lifted, naval blockade ended\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 11:22",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
+    },
+    {
+      "headline": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Oil futures stabilise after spike from US strike on Cuba\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-28 11:21",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+    },
+    {
+      "headline": "Plane thought to be carrying Russian man accused by West of spying lands in Moscow - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Plane thought to be carrying Russian man accused by West of spying lands in Moscow\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-28 11:14",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDZHUGFmNlJYMGJyWi0yeEw0YXEtY3FOUl9WU0NybXNKUGhuRWpvNFNid0hWZ2YyeXhqMldfOHhwZmRBS3cxaE84LWh2cjBOcDdhcXNUcUlhUFVhVmM2cnRiVEJ5d3BzSWtXZ3hQOWN5Uy1CWW01Yk1xY3FHMjVxSW9xdTVKcE1JWWVaNjNiZmYxS1pNQ1g4ZXZLVW5NOUlIWEJnbm5nenZhT1RnbC1aMkNPR0ZaWGhuRnluRUh6Q3VZZFU3?oc=5"
     }
   ]
 }
