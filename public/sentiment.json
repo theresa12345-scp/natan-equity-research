@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-28T23:41:04.814261",
+  "timestamp": "2026-12-29T14:14:20.929251",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 6.9,
-    "bullish": 8,
-    "neutral": 15,
-    "bearish": 2,
-    "high_priority": 8,
+    "avg_relevance": 7.0,
+    "bullish": 10,
+    "neutral": 11,
+    "bearish": 4,
+    "high_priority": 9,
     "material_events": 4
   },
   "sources": {
@@ -14,11 +14,11 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 14,
+    "Reuters": 13,
     "Bloomberg": 2,
+    "CNBC": 4,
     "Caixin/S&P Global": 1,
-    "MarketWatch": 2,
-    "CNBC": 2
+    "MarketWatch": 1
   },
   "top_signals": [
     {
@@ -28,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -38,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -48,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -58,7 +58,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -68,7 +68,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -78,7 +78,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -88,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -98,8 +98,18 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.reuters.com/markets/rates-bonds/"
+    },
+    {
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "score": 8,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "category": "us_monetary_policy",
+      "date": "2026-12-28 02:28",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -108,7 +118,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -118,128 +128,68 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-28 23:41",
+      "date": "2026-12-29 14:14",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-28 23:01",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+      "headline": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "score": 7,
+      "source": "MarketWatch",
+      "sentiment": "negative",
+      "impact": "It\u2019s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
+      "category": "fixed_income",
+      "date": "2026-12-29 12:36",
+      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
     },
     {
-      "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
-      "score": 6,
+      "headline": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
+      "score": 7,
       "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US stock bull market under pressure as 2027 kicks off\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-28 22:43",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5"
+      "sentiment": "negative",
+      "impact": "Indonesian mining shares drop after new 60% government levy ruling\u00a0\u00a0Reuters",
+      "category": "indonesia_economy",
+      "date": "2026-12-29 10:02",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5"
     },
     {
-      "headline": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
+      "headline": "Starbucks to test new food items in 2027 as turnaround gains steam",
       "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "One dead, five wounded, after shooting at Sikh temple in California\u00a0\u00a0Reuters",
+      "source": "CNBC",
+      "sentiment": "positive",
+      "impact": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
       "category": "global_markets",
-      "date": "2026-12-28 22:20",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5"
+      "date": "2026-12-29 14:03",
+      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
     },
     {
-      "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "headline": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "category": "global_markets",
+      "date": "2026-12-29 13:02",
+      "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+    },
+    {
+      "headline": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "positive",
-      "impact": "World stocks under pressure, dollar gains after US strike on Cuba\u00a0\u00a0Reuters",
+      "impact": "Dollar pauses after rally as investors take Cuba strike in stride\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-28 21:58",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+      "date": "2026-12-29 12:33",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
     },
     {
-      "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+      "headline": "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
       "score": 6,
       "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Cuba strikes spur Democrats to seek limits on Trump's war powers\u00a0\u00a0Reuters",
+      "sentiment": "positive",
+      "impact": "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-28 21:41",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
-    },
-    {
-      "headline": "US prepared for Cuba retaliation that never came - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US prepared for Cuba retaliation that never came\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-28 21:30",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
-    },
-    {
-      "headline": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-      "score": 6,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president\u2019s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-28 20:59",
-      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
-    },
-    {
-      "headline": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Oil prices settle lower, shaking off US strike on Cuba\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2026-12-28 20:40",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
-    },
-    {
-      "headline": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "score": 6,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "When picking dividend stocks, look beyond simply the yield",
-      "category": "us_equities",
-      "date": "2026-12-28 19:31",
-      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
-    },
-    {
-      "headline": "Macron calls US strikes on Cuba a violation of international law - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Macron calls US strikes on Cuba a violation of international law\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-28 19:23",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5"
-    },
-    {
-      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "negative",
-      "impact": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "category": "global_markets",
-      "date": "2026-12-28 18:35",
-      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
-    },
-    {
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Reuters | Breaking International News & Views\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2026-12-28 18:35",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5"
+      "date": "2026-12-29 12:04",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5"
     },
     {
       "headline": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
@@ -248,28 +198,78 @@
       "sentiment": "neutral",
       "impact": "Trump's Cuba strikes defy voters' midterm rebuke\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-28 18:25",
+      "date": "2026-12-29 11:56",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5"
     },
     {
-      "headline": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen - Reuters",
+      "headline": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-29 11:55",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+    },
+    {
+      "headline": "Britain says it cannot support US strike on Cuba, citing lack of evidence - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen\u00a0\u00a0Reuters",
+      "impact": "Britain says it cannot support US strike on Cuba, citing lack of evidence\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-28 18:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5"
+      "date": "2026-12-29 11:26",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ?oc=5"
     },
     {
-      "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-29 11:26",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5"
+    },
+    {
+      "headline": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "score": 6,
       "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "category": "global_markets",
+      "date": "2026-12-29 11:19",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+      "headline": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-29 11:11",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
+    },
+    {
+      "headline": "COMMENTARY: Which key trends will define energy markets in 2027? - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "COMMENTARY: Which key trends will define energy markets in 2027?\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-29 11:02",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5"
+    },
+    {
+      "headline": "Slovakia says EU statement on Cuba not strong enough - Reuters",
+      "score": 6,
+      "source": "Reuters",
       "sentiment": "positive",
-      "impact": "Nvidia could be the surprise 'contrarian' pick of 2027",
-      "category": "commodities",
-      "date": "2026-12-28 16:59",
-      "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      "impact": "Slovakia says EU statement on Cuba not strong enough\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-29 10:52",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU9SdnFDSXhLUThydlAxeGZFekxJTHd6ckcyTlZQVDU1a0dsY3g3dTJDRjg2aGVOckxqUjNEUC14dkZWWXcyLXkyeTI1U25vX1c4MWZvckFyMm44LVNBRGt4QU9UY211dXlMRXd3ekJVU19ZMm9tRkhtby1Ob3lrZ2Vfa3hTbmpXU21VZzZqUFBOaVJqZHphQlczc3YxVVVoRnc?oc=5"
     }
   ]
 }
