@@ -1,26 +1,25 @@
 {
-  "timestamp": "2026-12-31T13:40:28.545221",
+  "timestamp": "2026-12-31T20:48:30.612431",
   "summary": {
     "total_articles": 25,
-    "avg_relevance": 6.9,
-    "bullish": 12,
-    "neutral": 12,
-    "bearish": 1,
-    "high_priority": 10,
-    "material_events": 5
+    "avg_relevance": 7.0,
+    "bullish": 8,
+    "neutral": 14,
+    "bearish": 3,
+    "high_priority": 9,
+    "material_events": 4
   },
   "sources": {
     "Bank Indonesia": 1,
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "CBS News": 1,
-    "Reuters": 3,
-    "Bloomberg": 3,
+    "Reuters": 15,
+    "Bloomberg": 2,
     "The Wall Street Journal": 1,
     "Caixin/S&P Global": 1,
-    "CNBC": 5,
-    "MarketWatch": 7
+    "CNBC": 1,
+    "MarketWatch": 1
   },
   "top_signals": [
     {
@@ -30,7 +29,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -40,7 +39,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -50,7 +49,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -60,18 +59,8 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
-    },
-    {
-      "headline": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-      "score": 9,
-      "source": "CBS News",
-      "sentiment": "positive",
-      "impact": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-29 19:29",
-      "link": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
     },
     {
       "headline": "Indonesian Rupiah Stabilizes at 15,850/USD on Trade Surplus",
@@ -80,7 +69,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -90,7 +79,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -100,7 +89,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -110,18 +99,18 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.reuters.com/markets/rates-bonds/"
     },
     {
-      "headline": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+      "headline": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
       "score": 8,
       "source": "The Wall Street Journal",
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "impact": "Latest market news.",
-      "category": "fixed_income",
-      "date": "2026-12-29 21:02",
-      "link": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9"
+      "category": "us_monetary_policy",
+      "date": "2026-12-30 15:41",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026"
     },
     {
       "headline": "China Manufacturing PMI Expands to 51.5, Supporting EM Sentiment",
@@ -130,7 +119,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -140,138 +129,148 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2026-12-31 13:40",
+      "date": "2026-12-31 20:48",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "headline": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters",
       "score": 7,
-      "source": "CNBC",
-      "sentiment": "positive",
-      "impact": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-      "category": "us_monetary_policy",
-      "date": "2026-12-30 02:56",
-      "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
-    },
-    {
-      "headline": "Why Elon Musk\u2019s $1 trillion target for SpaceX revenue in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds",
-      "score": 6,
-      "source": "MarketWatch",
+      "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company \u2014 and that\u2019s a good thing for the stock.",
+      "impact": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook\u00a0\u00a0Reuters",
       "category": "corporate_earnings",
-      "date": "2026-12-31 12:00",
-      "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories"
+      "date": "2026-12-31 10:56",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5"
     },
     {
-      "headline": "Restaurant bankruptcies hit record high in 2026",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "positive",
-      "impact": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "category": "global_markets",
-      "date": "2026-12-30 17:39",
-      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
-    },
-    {
-      "headline": "Meta AI Chief Apologizes for \u2018Totally Dumb\u2019 Remarks to Founders",
-      "score": 6,
-      "source": "Bloomberg",
+      "headline": "Markets in 2026: Bombs, bonds and bots - Reuters",
+      "score": 7,
+      "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Meta Platforms Inc.\u2019s Alexandr Wang apologized for remarks he made during a private event for tech entrepreneurs, after the New York Times described the AI chief using a slur to disparage human intelligence.",
-      "category": "global_markets",
-      "date": "2026-12-30 04:29",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+      "impact": "Markets in 2026: Bombs, bonds and bots\u00a0\u00a0Reuters",
+      "category": "fixed_income",
+      "date": "2026-12-31 09:46",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5"
     },
     {
-      "headline": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+      "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
       "score": 6,
-      "source": "CNBC",
+      "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "impact": "New York increases Times Square New Year's Eve security amid overseas conflicts\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-30 03:26",
-      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      "date": "2026-12-31 20:15",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5"
     },
     {
-      "headline": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-      "score": 6,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "The \u2018death cross\u2019 is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "category": "us_equities",
-      "date": "2026-12-30 01:33",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f"
-    },
-    {
-      "headline": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "score": 6,
-      "source": "CNBC",
-      "sentiment": "positive",
-      "impact": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-      "category": "global_markets",
-      "date": "2026-12-29 14:03",
-      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
-    },
-    {
-      "headline": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "headline": "Our top and bottom 3 stocks this year \u2014 and what the laggards need to get back on track",
       "score": 6,
       "source": "CNBC",
       "sentiment": "neutral",
-      "impact": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "impact": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "category": "global_markets",
-      "date": "2026-12-29 11:19",
-      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+      "date": "2026-12-31 19:29",
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html"
     },
     {
-      "headline": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "score": 5,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-      "category": "global_markets",
-      "date": "2026-12-31 13:30",
-      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
-    },
-    {
-      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "score": 5,
-      "source": "MarketWatch",
+      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "score": 6,
+      "source": "Reuters",
       "sentiment": "negative",
-      "impact": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "impact": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-31 13:15",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+      "date": "2026-12-31 19:19",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
     },
     {
-      "headline": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-      "score": 5,
+      "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Precious metals market report will not be published on Friday, Jan 1\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-31 19:03",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5"
+    },
+    {
+      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Iran says it is ready for renewed war as Trump weighs resuming strikes\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-31 18:49",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+    },
+    {
+      "headline": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "score": 6,
       "source": "MarketWatch",
       "sentiment": "neutral",
-      "impact": "\u201cHe charges between 0.75% and 1% of the value of a client\u2019s portfolio, depending on its size.\u201d",
-      "category": "global_markets",
-      "date": "2026-12-31 13:15",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+      "impact": "\u201cAt some point, something is going to crack,\u201d says one economist \u2014 and that\u2019s when the bond market is going to rally.",
+      "category": "fixed_income",
+      "date": "2026-12-31 18:43",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
     },
     {
-      "headline": "The unlikely driver of value stocks\u2019 dramatic outperformance this year",
-      "score": 5,
-      "source": "MarketWatch",
+      "headline": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-31 17:42",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5"
+    },
+    {
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-31 17:40",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5"
+    },
+    {
+      "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "score": 6,
+      "source": "Reuters",
       "sentiment": "positive",
-      "impact": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "category": "global_markets",
-      "date": "2026-12-31 12:48",
-      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories"
+      "impact": "Oil and copper jump as Trump imposes tariffs, US stocks pull back\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-31 17:38",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
     },
     {
-      "headline": "Forget the \u2018death cross.\u2019 The stock market just flashed a buy signal.",
-      "score": 5,
-      "source": "MarketWatch",
-      "sentiment": "neutral",
-      "impact": "Why I\u2019m buying overlooked companies that benefit from AI-powered trading",
+      "headline": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "negative",
+      "impact": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2026-12-31 12:31",
-      "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories"
+      "date": "2026-12-31 17:14",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+      "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "positive",
+      "impact": "Oil surges 7% as Trump weighs resuming Iran strikes\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2026-12-31 16:58",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    },
+    {
+      "headline": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Trump's Cuba strikes open new chapter with no clear endgame\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2026-12-31 16:51",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
     }
   ]
 }
