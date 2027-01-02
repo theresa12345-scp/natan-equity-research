@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-02T12:48:19.825066",
+  "timestamp": "2027-01-02T19:15:36.479475",
   "summary": {
     "total_articles": 25,
     "avg_relevance": 6.9,
     "bullish": 7,
-    "neutral": 16,
-    "bearish": 2,
+    "neutral": 17,
+    "bearish": 1,
     "high_priority": 8,
     "material_events": 4
   },
@@ -14,9 +14,11 @@
     "Indonesia Stock Exchange": 1,
     "BPS Statistics Indonesia": 1,
     "Federal Reserve": 1,
-    "Reuters": 17,
-    "Bloomberg": 3,
-    "Caixin/S&P Global": 1
+    "Reuters": 14,
+    "Bloomberg": 2,
+    "Caixin/S&P Global": 1,
+    "MarketWatch": 1,
+    "CNBC": 3
   },
   "top_signals": [
     {
@@ -26,7 +28,7 @@
       "sentiment": "neutral",
       "impact": "The central bank maintained its benchmark rate amid global uncertainty, balancing growth support with currency stability. Foreign reserves remain robust at $151.8B, providing FX intervention capacity.",
       "category": "indonesia_monetary_policy",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/default.aspx"
     },
     {
@@ -36,7 +38,7 @@
       "sentiment": "positive",
       "impact": "Jakarta Composite Index maintains strength driven by banking and consumer sectors. Net foreign buying resumed as EM sentiment improves on Fed pivot expectations. YTD performance +2.3%.",
       "category": "indonesia_equities",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.idx.co.id/en/market-data/statistical-data/composite-index/"
     },
     {
@@ -46,7 +48,7 @@
       "sentiment": "positive",
       "impact": "Economic expansion driven by household consumption (+4.9%) and fixed investment (+5.1%). Manufacturing PMI at 52.3 signals continued expansion. Full-year growth projected at 5.05-5.15%.",
       "category": "indonesia_economy",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.bps.go.id/en/statistics-table/2/MTk3NSMy/gross-domestic-product--gdp-.html"
     },
     {
@@ -56,7 +58,7 @@
       "sentiment": "positive",
       "impact": "FOMC minutes suggest committee members see conditions for further easing. Core PCE trending toward 2.5% target. Markets pricing 65% probability of 25bp cut in December.",
       "category": "us_monetary_policy",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.federalreserve.gov/monetarypolicy.htm"
     },
     {
@@ -66,7 +68,7 @@
       "sentiment": "neutral",
       "impact": "Currency finds support from continued trade surplus ($10.5B Q3) and BI intervention. Carry trade dynamics remain favorable vs USD. Key resistance at 16,000 level.",
       "category": "indonesia_fx",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.reuters.com/markets/currencies/"
     },
     {
@@ -76,7 +78,7 @@
       "sentiment": "positive",
       "impact": "Major banks (BBCA, BBRI, BMRI) posted 12-15% earnings growth with NIMs expanding to 5.2-5.8%. Loan growth accelerated to 11.5% YoY. NPL ratios stable at 2.1-2.4%.",
       "category": "indonesia_financials",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.bloomberg.com/asia"
     },
     {
@@ -86,7 +88,7 @@
       "sentiment": "positive",
       "impact": "Index trading near 6,000 level as tech sector leads. Magnificent 7 stocks contribute 60% of YTD gains. Earnings growth re-accelerating to +8% YoY in Q4.",
       "category": "us_equities",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.bloomberg.com/markets"
     },
     {
@@ -96,7 +98,7 @@
       "sentiment": "neutral",
       "impact": "Bond yields decline as markets reprice Fed trajectory. Real yields at +2.0% remain attractive for fixed income allocations. Duration positioning shifts to neutral.",
       "category": "fixed_income",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.reuters.com/markets/rates-bonds/"
     },
     {
@@ -106,7 +108,7 @@
       "sentiment": "positive",
       "impact": "Factory activity strengthens on stimulus measures and export recovery. Positive read-through for Asian supply chains and commodity demand. EM currencies rally.",
       "category": "asia_economy",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.pmi.spglobal.com/Public/Home/PressRelease/"
     },
     {
@@ -116,58 +118,148 @@
       "sentiment": "neutral",
       "impact": "Oil prices stabilize on balanced supply-demand outlook. OPEC+ compliance remains high at 95%. Inventory levels normalize. Range-bound trading expected near term.",
       "category": "commodities",
-      "date": "2027-01-02 12:48",
+      "date": "2027-01-02 19:15",
       "link": "https://www.reuters.com/business/energy/"
     },
     {
-      "headline": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+      "headline": "America already had an inflation problem. The new strikes on Iran make it harder for the Fed to solve.",
       "score": 7,
-      "source": "Bloomberg",
+      "source": "MarketWatch",
       "sentiment": "positive",
-      "impact": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades.",
-      "category": "fixed_income",
-      "date": "2026-12-31 19:43",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak"
+      "impact": "\u201cGlobal energy prices will open the first trading day of the year sharply higher,\u201d Evercore analysts said.",
+      "category": "us_monetary_policy",
+      "date": "2027-01-02 19:01",
+      "link": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories"
     },
     {
-      "headline": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+      "headline": "What I got wrong about the stock market heading into 2027",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "Permit me to indulge in some self-flagellation as I recount what led me to commit capital at what now looks like an inopportune time.",
+      "category": "global_markets",
+      "date": "2027-01-02 18:49",
+      "link": "https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html"
+    },
+    {
+      "headline": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "IAEA says Iran's Isfahan nuclear complex was hit in attacks\u00a0\u00a0Reuters",
+      "impact": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2027-01-02 11:27",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5"
-    },
-    {
-      "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US, Israel strike Iran in major escalation of 10-month-old war\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 11:26",
+      "date": "2027-01-02 18:33",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
     },
     {
-      "headline": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities - Reuters",
+      "headline": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities\u00a0\u00a0Reuters",
+      "impact": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit\u00a0\u00a0Reuters",
+      "category": "commodities",
+      "date": "2027-01-02 18:33",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5"
+    },
+    {
+      "headline": "Air travel chaos in Middle East after US-Israeli strikes on Iran - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Air travel chaos in Middle East after US-Israeli strikes on Iran\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2027-01-02 11:16",
+      "date": "2027-01-02 18:29",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
     },
     {
-      "headline": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+      "headline": "EXCLUSIVE: Iran's security chiefs poised to steer war as US, Israel say Khamenei killed - Reuters",
       "score": 6,
       "source": "Reuters",
       "sentiment": "neutral",
-      "impact": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions\u00a0\u00a0Reuters",
+      "impact": "EXCLUSIVE: Iran's security chiefs poised to steer war as US, Israel say Khamenei killed\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2027-01-02 11:04",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5"
+      "date": "2027-01-02 18:25",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5"
+    },
+    {
+      "headline": "Which key Iranian figures have been killed in 10 months of US-Israeli strikes? - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Which key Iranian figures have been killed in 10 months of US-Israeli strikes?\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 18:12",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDZWb2FUcEdlUC1Db2VtclZxS1JMMlJ3Z2haQ2JTMC0ydEJ6SEVRc3VwcXlTU3JOMnhiYVJmcDJzS0ZTMGxKQ3lBZFBJa1NxTnYxeDVnUllxZDhNWUtUQkh3LVg4eUdMTDNLaUtUVUwzUXFlNGIwLTJ3NkxhSXNjYlVkb205TUd5ZWhNNDloWkx5c3RGakU3ZU8yVVk2VVdnTEppN3RVV0JuN28xa1M2TkN4by1Mdw?oc=5"
+    },
+    {
+      "headline": "Iran says it struck British base in Cyprus as aerial threats intercepted - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Iran says it struck British base in Cyprus as aerial threats intercepted\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 18:06",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5"
+    },
+    {
+      "headline": "Israel's Eisenkot says Iran's Supreme Leader Khamenei killed in strike -PM's office - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Israel's Eisenkot says Iran's Supreme Leader Khamenei killed in strike -PM's office\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 18:03",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlJpNVZQUGhMbjF1MEpDbXVFcUxibVhMM3RlcGZDcU80dFFmRzliRkpRU0R3M0VsUWptNUVXOFV0WnJjWldZRjNoUTRMSjFIN3RoSzFSWnBRQ0xaZ2xtS2ROVVRRdFU5cFkwM1VMTFRTQ1ZlMGQ0N0FSalNfR3FWYkRYbFBTR1hJdlRUQnRXUThicWw3djg0Y3d2U3VKaGJRaE1tTFhPWUp4NTBZZEdTdzVBd0Y2Vm1WdGlKei1GMmxZVThWMHczbkxB?oc=5"
+    },
+    {
+      "headline": "Burnham says UK, France and Germany aligned on Iran de-escalation - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Burnham says UK, France and Germany aligned on Iran de-escalation\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 17:43",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWRUT2djazc2bXRoRzFmemFyU1JrWDBwSlpaRUxHSUxhMm5PTlVtS0hMOHdqc2ZoOGJxMWFISVRhVXVCMUNHYmN6Y2l5UUlGUUtYZVdjUWtENkFNWnplZnJ0R3ljNGIwaHA3NFhNdFhpUHJuU2g2TmlWNGxvRnVUa2MweDBsMkt6anI5eFZUR3MxamYxWWxlVWFkcXJPcjJkUnE2cGtFc1RHQQ?oc=5"
+    },
+    {
+      "headline": "Trump says Iranian Supreme Leader Khamenei is dead - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Trump says Iranian Supreme Leader Khamenei is dead\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 17:39",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREMyVzRLUnJYR1NlM3hUTkltLVZwd3d0SS1felhYcGJyX0g2b2NkdDlOV3daNVlVYjRIYVRXRmFCSFZ6SHlGN0tuYldYdHhQY18xcXNndTBfNlVKRk04dUI1aWdGZEpnbDBQMGhTZFdTRW9sZUliNnl0aENHTGtlVnFoZGtWTzk5bUpMT2JkZXFUZzVVa3hrWUNJS1dHdDFwSWxEdjFOQQ?oc=5"
+    },
+    {
+      "headline": "Wall Street's Santa Claus rally fizzles \u2014 but we're buying two AI stocks for the long haul",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "negative",
+      "impact": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+      "category": "us_equities",
+      "date": "2027-01-02 17:28",
+      "link": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html"
+    },
+    {
+      "headline": "I hosted more than 30 times during my first full year as a homeowner\u2014what it taught me about the connections people crave",
+      "score": 6,
+      "source": "CNBC",
+      "sentiment": "neutral",
+      "impact": "In her first full year in her new home, Nicoletta Richardson hosted over 30 times. She shares what she learned about cultivating a real sense of belonging.",
+      "category": "global_markets",
+      "date": "2027-01-02 17:00",
+      "link": "https://www.cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html"
+    },
+    {
+      "headline": "Lebanese officials say country should avoid new war, in message meant for Hezbollah - Reuters",
+      "score": 6,
+      "source": "Reuters",
+      "sentiment": "neutral",
+      "impact": "Lebanese officials say country should avoid new war, in message meant for Hezbollah\u00a0\u00a0Reuters",
+      "category": "global_markets",
+      "date": "2027-01-02 16:58",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDR5RXNYUFltaEYzcW1pSkp3cVExcWlTeVk5YjBKRXNTRDRiNGdaS2k4RnFfclRGd01hVERmREFvVmc1ZVE0dG1wR3B2YUEyNmp2bTZsYXJYOFVpV0dnM3Y5UnRBMDIxaWZzdXhoOEV4cUVINlNCSWhSYjVCRXNOakZlWGV0OWQycXRFdW5YZk1HQ3dsOF81MGhaWUFPanRKUXA1U1ltQnVsWlZMSGxSXzJfWjdQUlpxZDJnNzFHVXlhQUZJM3QzaQ?oc=5"
     },
     {
       "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
@@ -176,98 +268,8 @@
       "sentiment": "neutral",
       "impact": "Reaction to renewed US and Israeli strikes on Iran\u00a0\u00a0Reuters",
       "category": "global_markets",
-      "date": "2027-01-02 11:01",
+      "date": "2027-01-02 16:28",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5"
-    },
-    {
-      "headline": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 10:01",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5"
-    },
-    {
-      "headline": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "negative",
-      "impact": "With strikes on Cuba and Iran Trump looks past risks to his legacy\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 09:14",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5"
-    },
-    {
-      "headline": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US Embassy in Riyadh is hit, no casualties, WSJ reports\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 09:12",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
-    },
-    {
-      "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "Renewed attacks on Iran put fresh upward pressure on oil prices\u00a0\u00a0Reuters",
-      "category": "commodities",
-      "date": "2027-01-02 08:31",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
-    },
-    {
-      "headline": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "One killed, 12 injured by debris from air defence interception in Dubai, media office says\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 08:24",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5"
-    },
-    {
-      "headline": "US-Israeli attacks raise question over fate of Iran\u2019s new supreme leader - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US-Israeli attacks raise question over fate of Iran\u2019s new supreme leader\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 08:23",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5"
-    },
-    {
-      "headline": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 08:22",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
-    },
-    {
-      "headline": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility\u00a0\u00a0Reuters",
-      "category": "us_equities",
-      "date": "2027-01-02 07:58",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5"
-    },
-    {
-      "headline": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
-      "score": 6,
-      "source": "Reuters",
-      "sentiment": "neutral",
-      "impact": "US intelligence chiefs say Iran accelerating chemical weapons development\u00a0\u00a0Reuters",
-      "category": "global_markets",
-      "date": "2027-01-02 07:55",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5"
     }
   ]
 }
